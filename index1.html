@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IF Masalalari</title>
+</head>
+<body>
+
+    <script>
+        // if1
+        {
+            let x = 5;
+            if (x > 0) {
+                x = x + 1;
+            }
+            console.log("if1 natija:", x);
+        }
+
+        // if2
+        {
+            let x = 0;
+            if (x > 0) {
+                x = x + 1;
+            } else if (x < 0) {
+                x = x - 2;
+            } else {
+                x = 10;
+            }
+            console.log("if2 natija:", x);
+        }
+
+        // if3
+        {
+            let a = 5, b = -2, c = 8;
+            let count = 0;
+            if (a > 0) count++;
+            if (b > 0) count++;
+            if (c > 0) count++;
+            console.log("if3 musbat sonlar:", count);
+        }
+
+        // if4
+        {
+            let a = 12, b = 7;
+            console.log("if4 katta son:", a > b ? a : b);
+        }
+
+        // if5
+        {
+            let a = 15, b = 20;
+            console.log("if5 kichik son tartibi:", a < b ? 1 : 2);
+        }
+
+        // if6
+        {
+            let a = 4, b = 11;
+            if (a > b) {
+                console.log("if6 katta:", a, "kichik:", b);
+            } else {
+                console.log("if6 katta:", b, "kichik:", a);
+            }
+        }
+
+        // if7
+        {
+            let A = 15, B = 6;
+            if (A > B) {
+                let temp = A;
+                A = B;
+                B = temp;
+            }
+            console.log("if7 A:", A, "B:", B);
+        }
+
+        // if8
+        {
+            let A = 5, B = 9;
+            if (A !== B) {
+                let sum = A + B;
+                A = sum;
+                B = sum;
+            } else {
+                A = 0;
+                B = 0;
+            }
+            console.log("if8 A:", A, "B:", B);
+        }
+
+        // if9
+        {
+            let A = 6, B = 13;
+            if (A !== B) {
+                let max = A > B ? A : B;
+                A = max;
+                B = max;
+            } else {
+                A = 0;
+                B = 0;
+            }
+            console.log("if9 A:", A, "B:", B);
+        }
+
+        // if10
+        {
+            let a = 14, b = 5, c = 9;
+            let min = a;
+            if (b < min) min = b;
+            if (c < min) min = c;
+            console.log("if10 eng kichik:", min);
+        }
+
+        // if11
+        {
+            let a = 10, b = 4, c = 7;
+            let max = a;
+            if (b > max) max = b;
+            if (c > max) max = c;
+
+            let min = a;
+            if (b < min) min = b;
+            if (c < min) min = c;
+
+            let orta = (a + b + c) - max - min;
+            console.log("if11 o'rtacha:", orta);
+        }
+
+        // if12
+        {
+            let a = 5, b = 12, c = 3;
+            let min = a;
+            if (b < min) min = b;
+            if (c < min) min = c;
+
+            if (min === a) {
+                console.log("if12 eng katta ikkitasi:", b, "va", c);
+            } else if (min === b) {
+                console.log("if12 eng katta ikkitasi:", a, "va", c);
+            } else {
+                console.log("if12 eng katta ikkitasi:", a, "va", b);
+            }
+        }
+
+        // if13
+        {
+            let A = 2, B = 5, C = 9;
+            if (A < B && B < C) {
+                A *= 2; B *= 2; C *= 2;
+            } else {
+                A = -A; B = -B; C = -C;
+            }
+            console.log("if13 A, B, C:", A, B, C);
+        }
+
+        // if14
+        {
+            let A = 12, B = 7, C = 2;
+            if ((A < B && B < C) || (A > B && B > C)) {
+                A *= 2; B *= 2; C *= 2;
+            } else {
+                A = -A; B = -B; C = -C;
+            }
+            console.log("if14 A, B, C:", A, B, C);
+        }
+
+        // if15
+        {
+            let a = 5, b = 9, c = 5, d = 5;
+            if (b === c && c === d) {
+                console.log("if15 farqli son tartibi:", 1);
+            } else if (a === c && c === d) {
+                console.log("if15 farqli son tartibi:", 2);
+            } else if (a === b && b === d) {
+                console.log("if15 farqli son tartibi:", 3);
+            } else {
+                console.log("if15 farqli son tartibi:", 4);
+            }
+        }
+
+        // if16
+        {
+            let x = 1.5;
+            let natija;
+            if (x <= 0) {
+                natija = -x;
+            } else if (x > 0 && x < 2) {
+                natija = x ** 2;
+            } else {
+                natija = 4;
+            }
+            console.log("if16 natija:", natija);
+        }
+    </script>
+
+</body>
+</html>
